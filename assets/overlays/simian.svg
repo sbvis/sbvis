@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340">
+  <rect width="520" height="50" fill="#11161b"/>
+  <rect y="306" width="520" height="34" fill="#11161b"/>
+  <path d="M0 2H520M0 49H520M0 306H520" stroke="#75a9a0" stroke-width="2"/>
+  <g font-family="Menlo, monospace">
+    <text x="18" y="20" fill="#75a9a0" font-size="10" letter-spacing="2">04 / COMPARATIVE BIOLOGY</text>
+    <text x="18" y="41" fill="#f3eee6" font-family="Arial, sans-serif" font-size="18" font-weight="700">Cytosplore Simian Viewer</text>
+    <text x="18" y="328" fill="#c9c4bc" font-size="10" letter-spacing="1">CELL TYPES   /   PRIMATE SPECIES</text>
+  </g>
+</svg>
