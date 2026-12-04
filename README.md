@@ -18,7 +18,7 @@
     <a href="https://www.linkedin.com/in/basusoumyadeep/">LinkedIn</a>　·　
     <a href="https://soumyadeep-basu.webnode.page">Message me</a>　·　
     <a href="https://scholar.google.com/citations?user=ViPgpp0AAAAJ&amp;hl=en">Google Scholar</a>　·　
-    <a href="https://soumyadeep-basu.medium.com/">Medium</a><br>
+    <a href="https://soumyadeep-basu.medium.com/">Medium blogs</a><br>　·　
     <a href="https://viewer.cytosplore.org/#get">Software download</a>
   </p>
 </div>
