@@ -1,32 +1,48 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-art/banner-dark.webp">
+    <img src="assets/profile-art/banner-light.webp" alt="Soumyadeep Basu turning complex data into visual systems" width="100%">
+  </picture>
 
-<img src="assets/profile-art/data-visualization-banner.webp" width="100%" alt="Soumyadeep Basu at the thesis wall, where handwritten ideas flow into data visualizations" />
-
-### Soumyadeep Basu
-
-**DATA VISUALIZATION**　·　**RESEARCH SOFTWARE DEVELOPMENT**　·　**HUMAN COMPUTER INTERACTION**
-
-[Portfolio](https://sbvis.github.io/soumyadeep/)　·　[LinkedIn](https://www.linkedin.com/in/basusoumyadeep/)　·　[Live viewers](https://viewer.cytosplore.org/projects/)
-
+  <h1 align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/profile-art/name-dark.gif">
+      <img src="assets/profile-art/name-light.gif" alt="Soumyadeep Basu" width="100%">
+    </picture>
+  </h1>
+  <p align="center"><strong>VISUAL ANALYTICS · RESEARCH SOFTWARE ENGINEERING<br>HUMAN COMPUTER INTERACTION</strong></p>
+  <p align="center">
+    <a href="https://sbvis.github.io/soumyadeep/">Portfolio</a> · <a href="https://www.linkedin.com/in/basusoumyadeep/">LinkedIn</a><br>
+    <a href="https://viewer.cytosplore.org/#get">Software download</a> · <a href="https://viewer.cytosplore.org/projects/">Live viewers</a>
+  </p>
 </div>
 
-## Interactive Software
+<br>
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sbvis.github.io/project_blogs/?post=evoviewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/previews/dark/evolution.gif"><img src="assets/previews/light/evolution.gif" alt="Animated Cytosplore EvoViewer recording" width="100%"></picture></a>
+      <sub><a href="https://github.com/sbvis/CytosploreEvoViewer">SOURCE</a>　·　<a href="https://doi.org/10.1109/PacificVis64226.2025.00021">PAPER</a>　·　<a href="https://www.manivault.studio/tutorials/cytosplore-evoviewer">FIELD NOTES</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sbvis.github.io/project_blogs/?post=gradient-surfer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/previews/dark/spatial.gif"><img src="assets/previews/light/spatial.gif" alt="Animated Cytosplore Gradient Surfer recording" width="100%"></picture></a>
+      <sub><a href="https://github.com/sbvis/CytosploreGradientSurfer">SOURCE</a>　·　<a href="https://publications.graphics.tudelft.nl/papers/826">PAPER</a>　·　<a href="https://www.manivault.studio/tutorials/cytosplore-gradient-surfer/">FIELD NOTES</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sbvis.github.io/project_blogs/?post=simianviewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/previews/dark/simian.gif"><img src="assets/previews/light/simian.gif" alt="Animated Cytosplore Simian Viewer recording" width="100%"></picture></a>
+      <sub><a href="https://github.com/sbvis/CytosploreSimianViewer">SOURCE</a>　·　<a href="https://doi.org/10.2312/vcbm.20231219">PAPER</a>　·　<a href="https://www.manivault.studio/tutorials/cytosplore-simianviewer">FIELD NOTES</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sbvis.github.io/project_blogs/?post=atacviewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/previews/dark/multimodal.gif"><img src="assets/previews/light/multimodal.gif" alt="Animated Cytosplore ATAC Viewer recording" width="100%"></picture></a>
+      <sub><a href="https://github.com/sbvis/CytosploreATACViewer">SOURCE</a>　·　<a href="https://doi.org/10.1016/j.cell.2026.10.007">PAPER</a>　·　<a href="https://www.manivault.studio/tutorials/cytosplore-atacviewer/">FIELD NOTES</a></sub>
+    </td>
+  </tr>
+</table>
 
-|                                                                                                                                                                                                              |                                                                                                                                                                                                                                                      |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| <a href="https://sbvis.github.io/project_blogs/?post=evoviewer"><img src="assets/previews/evolution.gif" width="100%" alt="Cytosplore EvoViewer comparing cell populations and phylogenetic patterns" /></a> | <a href="https://sbvis.github.io/project_blogs/?post=gradient-surfer"><img src="assets/previews/spatial.gif" width="100%" alt="Cytosplore Gradient Surfer exploring spatial gene-expression patterns" /></a>                                         |
-| [Source](https://github.com/sbvis/CytosploreEvoViewer)　·　[Paper](https://doi.org/10.1109/PacificVis64226.2025.00021)　·　[Guide](https://www.manivault.studio/tutorials/cytosplore-evoviewer)                  | [Source](https://github.com/sbvis/CytosploreGradientSurfer)　·　[Paper](https://publications.graphics.tudelft.nl/papers/826)　·　[Guide](https://www.manivault.studio/tutorials/cytosplore-gradient-surfer/)                                             |
-| <a href="https://sbvis.github.io/project_blogs/?post=atacviewer"><img src="assets/previews/multimodal.gif" width="100%" alt="Cytosplore ATAC Viewer connecting chromatin, RNA, and tissue context" /></a>    | <a href="https://sbvis.github.io/project_blogs/?post=simianviewer"><img src="assets/previews/simian.gif" width="100%" alt="Cytosplore Simian Viewer comparing cell types across primates" /></a>                                                     |
-| [Source](https://github.com/sbvis/CytosploreATACViewer)　·　[Cell paper](https://doi.org/10.1016/j.cell.2026.10.007)　·　[Guide](https://www.manivault.studio/tutorials/cytosplore-atacviewer/)                  | [Source](https://github.com/sbvis/CytosploreSimianViewer)　·　[VCBM paper](https://doi.org/10.2312/vcbm.20231219)　·　[Science paper](https://doi.org/10.1126/science.ade9516)　·　[Guide](https://www.manivault.studio/tutorials/cytosplore-simianviewer) |
+<p align="center"><sub>Built with C++ · Qt · Python · JavaScript · WebGL · D3.js · React · TypeScript · ManiVault · CI/CD</sub></p>
 
-</div>
+<p align="center"><a href="https://www.manivault.studio/">ManiVault Studio</a>　·　<a href="https://viewer.cytosplore.org/">Cytosplore Viewer</a></p>
 
-<div align="center">
-
-`C++`　`Qt`　`Python`　`D3.js`　`OpenGL`　`ManiVault Studio`
-
-[Get the Cytosplore Viewer](https://viewer.cytosplore.org/#get)　·　[ManiVault Studio](https://www.manivault.studio/)
-
-</div>
