@@ -14,10 +14,12 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1100&color=58A6FF&center=true&vCenter=true&width=760&lines=VISUAL+ANALYTICS+%E2%86%92+INTERACTIVE+TOOLS;SPATIAL+%26+MULTIMODAL+DATA+VISUALIZATION;RESEARCH+SOFTWARE+%C2%B7+C%2B%2B+%C2%B7+QT+%C2%B7+WEBGL;HUMAN-CENTERED+TOOLS+FOR+COMPLEX+DATA" alt="Animated words: visual analytics, spatial and multimodal visualization, research software, and human-centered tools">
   </p>
   <p align="center">
-    <a href="https://sbvis.github.io/soumyadeep/">↗ Portfolio</a>　
-    <a href="https://www.linkedin.com/in/basusoumyadeep/">↗ LinkedIn</a>　
-    <a href="https://viewer.cytosplore.org/#get">↓ Software</a>　
-    <a href="https://viewer.cytosplore.org/projects/">◉ Live viewers</a>
+    <a href="https://sbvis.github.io/soumyadeep/">Portfolio</a>　·　
+    <a href="https://www.linkedin.com/in/basusoumyadeep/">LinkedIn</a>　·　
+    <a href="https://soumyadeep-basu.webnode.page">Message me</a>　·　
+    <a href="https://scholar.google.com/citations?user=ViPgpp0AAAAJ&amp;hl=en">Google Scholar</a>　·　
+    <a href="https://soumyadeep-basu.medium.com/">Medium</a><br>
+    <a href="https://viewer.cytosplore.org/#get">Software download</a>
   </p>
 </div>
 
